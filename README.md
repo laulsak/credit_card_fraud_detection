@@ -119,6 +119,7 @@ Below is a comparison of the precision-recall curves for the two baseline models
 ### Install dependencies
 ```bash
 pip install -r requirements.txt
+```
 
 ### Run exploratory data analysis
 python src/eda_and_dataloader.py
