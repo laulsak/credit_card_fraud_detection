@@ -23,9 +23,9 @@ rather than relying on accuracy alone.
 
 the dataset contains anonymized PCA-transformed features (`V1`-`V28`), along with:
 
-- `Time``
-- `Amount``
-- target variable `Class``
+- `Time`
+- `Amount`
+- target variable `Class`
 
 Target values:
 - `0`= non-fraud
@@ -86,7 +86,7 @@ the project uses scikit-learn pipelines and column-based preprocessing.
 -Remaining PCA-transformed features are passed through unchanged
 
 ### Models
-- Logistic Regression with `class_weight="balanced"``
+- Logistic Regression with `class_weight="balanced"`
 - Random Forest with `class_weight="balanced"`
 
 ## Results
