@@ -122,25 +122,39 @@ pip install -r requirements.txt
 ```
 
 ### Run exploratory data analysis
+```bash
 python src/eda_and_dataloader.py
+```
 
 ### Run the dummy baseline
+```bash
 python src/dummy_baseline.py
+```
  
 ### Train and evaluate logistic regression
+```bash
 python src/train_logreg.py
+```
 
 ### Train and evaluate random forest
+```bash
 python src/train_random_forest.py
+```
 
 ### Run threshold tuning
+```bash
 python src/threshold_tuning.py
+```
 
 ### Generate the logistic regression PR curve
+```bash
 python src/pr_curve.py
+```
 
 ### Generate the model comparison PR curve
+```bash
 python src/compare_pr_curves.py
+```
 
 ## Tech Stack
 
